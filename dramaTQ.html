@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Kịch bản: Olympic Tiếng Trung</title>
+
+<style>
+body {
+    font-family: Arial;
+    background: #f4f6f8;
+    padding: 20px;
+}
+.scene {
+    background: white;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+.character {
+    font-weight: bold;
+    color: #e74c3c;
+}
+.stage {
+    font-style: italic;
+    color: gray;
+}
+button {
+    margin: 8px;
+    padding: 10px 12px;
+    cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<h1>KỊCH BẢN: OLYMPIC TIẾNG TRUNG</h1>
+
+<!-- ===== AUDIO ===== -->
+<audio id="bgMusic" loop>
+    <source src="nhac-nen.mp3" type="audio/mpeg">
+</audio>
+
+<audio id="scene1Music">
+    <source src="Music/hongkong.mp3" type="audio/mpeg">
+</audio>
+
+<audio id="sadMusic">
+    <source src="nhac-buon.mp3" type="audio/mpeg">
+</audio>
+
+<audio id="danceMusic">
+    <source src="nhac-nhay.mp3" type="audio/mpeg">
+</audio>
+
+<!-- ===== CONTROL ===== -->
+<div>
+    <button onclick="playBG()">PAUSE</button>
+</div>
+
+<div class="scene">
+<h2>CẢNH 1</h2>
+
+<button onclick="playScene1()">🎵 Nhạc Hongkong</button>
+<button onclick="playSad()">🎵 Nhạc buồn</button>
+
+<p class="stage">(Chữ Hán bay lơ lửng)</p>
+<p>(KHIÊM RA SAU GHẾ MỚI TẮT NHẠC)</p>
+<p>
+    <span class="character">Linh:</span> Ơ… những chữ này… nhìn như đang… nhảy múa vậy! 
+    Mình nhớ là đang trong lớp học tiết tiếng Trung mà, Linh ơi là Linh, học hành kiểu gì mà lậm tới mức lạc vào lễ hội chữ Hán luôn rồi?
+</p>
+<p>
+    <b>(Chữ Hán bước ra, mặc trang phục rực rỡ, nhảy múa, giọng tự tin, hơi kiêu căng)</b>
+</p>    
+<p><span class="character">Chữ Hán:</span> “Ah! Nữ nhân, em thật thú vị. Em đã thành công thu hút sự chú ý của tôi rồi đấy. Tôi đã chờ đợi cái ngày này rất lâu, cuối cùng thì cũng có một người dám nhìn thẳng vào tôi mà không chạy trốn! Em… em có nghĩ em có thể chinh phục được tôi không?”</p>
+
+<p><span class="character">Linh:</span> (lúng túng, cầm sách run run) “Ờ... ờ thì... tớ… tớ đang cố nhớ… nhưng cứ nhìn vào cậu là tớ lại ói ra hết mọi thứ trong đầu!”</p>
+
+<p><span class="character">Linh:</span> (nhìn vào chữ Hán) “Cậu là chữ ‘马’… phải không?” (đọc thành “mà”)</p>
+
+<p><span class="character">Chữ Hán:</span> (cười khúc khích, đi vòng quanh Linh) “Hahaha! Cậu đọc sai thanh điệu của tớ rồi! Tớ là ‘mǎ’ – ngựa, không phải ‘mà’. Sai thanh điệu là thay đổi cả ý nghĩa, cậu biết không!”</p>
+
+<p><span class="character">Linh:</span> “Tớ xin lỗi, tớ đang cố gắng mà…”</p>
+
+<p><span class="character">Chữ Hán:</span> “Cố gắng? Hahaha! Hai từ ‘cố gắng’! Nhớ không chỉ đơn giản là nhìn, mà là phải thấu hiểu ‘tâm hồn’ của tớ! Cậu thấy ghi nhớ tớ có dễ không?”</p>
+
+<p><span class="character">Linh:</span> (than thở, mệt mỏi) “Dễ… dễ gì chứ! Nhìn vào đủ loại nét, nét ngang, nét sổ… sao tớ có thể nhớ nổi tất cả?”</p>
+
+<p><span class="character">Chữ Hán:</span> (giơ tay, giả bộ nghiêm nghị) “Nhớ được tớ là một nghệ thuật, không phải trò chơi đâu nhé! Không phải cứ nhìn là được đâu.”</p>
+
+<p><span class="character">Linh:</span> (hơi tức giận) “Tớ… tớ muốn nhớ mà… nhưng tớ cứ lẫn lộn các chữ, viết sai cả nét đầu tiên nữa!”</p>
+
+<p><span class="character">Chữ Hán:</span> (cười mỉa) “Vậy là cậu đã thất bại ngay từ bước khởi đầu! Đến cả những nét đầu tiên cậu cũng không coi trọng thì hy vọng gì ở tương lai đây!”</p>
+
+<p><span class="character">Chữ Hán:</span> (ngừng khoảng 1 giây) “Thôi được! Để tớ giúp cậu từ những thứ đơn giản nhất. Này, hãy cầm cuốn sách này và đọc ngay những thanh điệu trong đó cho tớ!”</p>
+
+<p><span class="character">Chữ Hán:</span> (quay ra khán giả, giọng châm biếm) “Đó, thấy chưa, mọi người? Đến bố nó cũng không dám đọc, tại có bao giờ học đâu mà biết!”</p>
+
+<p><b>(Thanh điệu xuất hiện: diễn viên cầm ruy băng màu tượng trưng, lượn xung quanh Linh. Mỗi lần Linh đọc sai, ruy băng “vỗ” nhẹ, âm thanh hài hước)</b></p>
+
+<p><span class="character">Linh:</span> (hốt hoảng) “Đây.. để tớ đọc cho nghe... aaaaaaa! Mọi thứ như bắt đầu hóa điên với tớ ngày hôm nay rồi đấy, sao thiết bị phát ra chữ Hán cứ chập chờn vậy?”</p>
+
+<p><span class="character">Chữ Hán:</span> (cười lớn, nhún vai) “Cậu học hành như thế thì chả bao giờ tiến bộ lên được đâu!”</p>
+
+<p><span class="character">Linh:</span> (ngồi bệt xuống, thở dài) “Tớ… tớ chẳng hiểu sao mình đã cố hết sức rồi… nhưng chẳng thể học nổi.”</p>
+
+<p><span class="character">Chữ Hán:</span> (giả bộ giận dỗi, quay lưng) “Cố hết sức? Hahaha! Cậu gọi đó là cố hết sức ư? Vậy thì cậu sẽ mãi không hiểu tớ đâu!”</p>
+
+<p><span class="character">Linh:</span> (nổi giận, đứng lên) “Cậu… cậu bắt tớ phải nhớ tất cả chữ Hán ngay từ đầu sao? Cái gì cũng cần phải có thời gian chứ, cậu làm mọi thứ rối tung lên hết cả rồi!”</p>
+
+<p><span class="character">Chữ Hán:</span> (cười mỉa, bước lại gần) “Rối tung? Thế mới thú vị chứ! Nếu mọi thứ dễ dàng, cậu còn gì để học hỏi? Hãy vượt qua khó khăn và chinh phục tớ đi! Nào, đừng ủ rũ nữa, nhìn cậu như một con thỏ lạc vào rừng chữ Hán vậy! Ai không biết lại bảo tớ bắt nạt cậu.”</p>
+
+<p><span class="character">Linh:</span> (ném sách xuống đất, giận dỗi) “Đủ rồi! Tớ… tớ bỏ cuộc! Đã học 2 năm rồi nhưng tớ chẳng thể nhớ nổi cậu nữa!”</p>
+
+<p><span class="character">Chữ Hán:</span> (giả vờ giận, hát) “2 năm qua cậu nghĩ chỉ có mình cậu cố gắng à? Còn tớ... tớ cũng đã bên cạnh cậu 2 năm rồi đấy! Sống như một thằng chồng không danh phận. 2 năm cố chấp...”</p>
+
+<p><span class="character">Linh:</span> (dở khóc dở cười, nắm tóc) “Tại vì cậu quá khó! Nhìn một phát là muốn ói… Chúng mình không chung đường đâu Hán ạ!”</p>
+
+<p><span class="character">Chữ Hán:</span> (giật mình, giả vờ xúc động) “Cậu sẽ không sống nổi qua 3 học phần tiếng Trung được đâu. Bởi vì không ai có thể qua được các học phần tiếng Trung mà thiếu bọn tớ cả.”</p>
+
+<p><b>(Linh gục đầu xuống bàn, thở dài, sân khấu tắt đèn kèm tiếng than thở) 
+    “Không học nữa, không học nữa, ai bắt cũng không học.”</b></p>
+</div>
+
+<div class="scene">
+<h2>CẢNH 2</h2>
+
+<p><b>(Tiếng bạn gọi Linh dậy: “Linh, dậy đi, Linh... sao ngủ gật trong lớp mà ngủ sâu thế”. Linh giật mình tỉnh dậy)</b></p>
+
+<p><span class="character">Linh:</span> (hoảng hốt) “Ơ đâu là tôi, đâu là ai... ôi hóa ra là mơ à, sợ hết cả Linh...”</p>
+
+<p><span class="character">Cô giáo:</span> “Linh, em sao đấy, sao mà mặt hoảng hốt thế?”</p>
+
+<p><span class="character">Linh:</span> “Ui cô ơi, em không học nổi tiếng Trung nữa đâu cô ơi, em ám ảnh Hán ngữ rồi, Hán tự này cả vào trong giấc mơ rồi ạ.”</p>
+
+<p><span class="character">Cô giáo:</span> (giọng dịu dàng nhưng nghiêm túc) “Linh! Bình tĩnh em nhé. Mệt mỏi là điều bình thường, nhưng từ bỏ không bao giờ là cách giải quyết. Cô biết việc học chữ Hán khiến em căng thẳng.”</p>
+
+<p><span class="character">Linh:</span> (ngẩng lên, run run) “Cô… cô không hiểu… em đã cố hết sức, nhưng cứ sai mãi, từ thì em đọc sai thanh điệu, có từ em còn quên mất luôn…”</p>
+
+<p><span class="character">Cô giáo:</span> (mỉm cười, bước đến gần Linh) “Ừ, sai là đúng rồi. Sai là bước đầu tiên để em học và nhớ lâu. Cô sẽ chỉ em vài phương pháp giúp học chữ Hán hiệu quả hơn, không bị rối, và đặc biệt là nhớ lâu hơn.”</p>
+
+<p><span class="character">Linh:</span> “Thật ạ cô? Em đã cố gắng chăm chỉ học mà kết quả vẫn thế cô ạ.”</p>
+
+<p><span class="character">Cô giáo:</span> “Được rồi. Trước hết, em hãy học từng nét một. Chữ Hán là nghệ thuật của từng nét, không phải trò chạy đua. Thứ hai, kết hợp âm thanh với hình ảnh. Ví dụ, khi em đọc chữ ‘马’, hãy tưởng tượng một con ngựa chạy tung tăng – mỗi thanh điệu là một nhịp chuyển động của ngựa. Thứ ba, đừng học chép máy móc. Hãy tạo câu chuyện vui cho mỗi chữ. Ví dụ, chữ ‘谢’ – ‘cảm ơn’ – hãy tưởng tượng em đang cúi đầu cảm ơn một con mèo đang đứng trên bàn.”</p>
+
+<p><b>(các bạn trong lớp giơ tay, lên tiếng đồng loạt, biểu cảm mệt mỏi, loay hoay với sách vở)</b></p>
+
+<p><span class="character">Bạn 1:</span> “Cô ơi, tớ đọc chữ này đúng thanh điệu còn khó nữa, huống hồ gì nhớ mặt chữ!”</p>
+
+<p><span class="character">Bạn 2:</span> “Cô ơi, tớ chỉ học chép đi chép lại thôi, nhưng vừa học xong là quên sạch!”</p>
+
+<p><span class="character">Bạn 3:</span> “Cô, tớ phát âm chữ ‘zài’ thành ‘zai’ mãi, nghe như không đúng gì cả…”</p>
+
+<p><span class="character">Cô:</span> (gật đầu, mỉm cười) “Đúng rồi, đó là lý do học chữ Hán rất cần phương pháp. Cô sẽ hướng dẫn các em:”</p>
+
+<p><span class="character">Cô:</span> “1. Học theo nhóm nét giống nhau. Nét ngang, nét sổ, nét móc… nhóm lại để dễ nhớ.”</p>
+
+<p><span class="character">Cô:</span> “2. Kết hợp thanh điệu với hình ảnh. Tạo nhịp điệu trong đầu khi đọc, ví dụ như ‘ruy băng’ nhảy múa cùng thanh điệu.”</p>
+
+<p><span class="character">Cô:</span> “3. Tạo câu chuyện hoặc hình ảnh vui cho mỗi chữ. Khi vui, trí nhớ sẽ ghi lâu hơn.”</p>
+
+<p><span class="character">Cô:</span> “4. Ôn tập thường xuyên, mỗi lần nhìn chữ hãy thử viết ra và phát âm đúng thanh điệu.”</p>
+
+<p><span class="character">Linh:</span> (mắt sáng lên, nở nụ cười nhỏ) “Dạ vâng, em cảm ơn cô. (nhìn vào quyển sách) Chữ Hán, tớ muốn thử lại! Tớ sẽ chinh phục cậu, nhưng theo cách của riêng mình!”</p>
+
+<p><span class="character">Cô:</span> (mỉm cười, giơ tay hướng dẫn cả lớp) “Nhìn xem, mỗi chữ là một nhân vật, không có gì phải sợ. Cô và các em sẽ cùng nhau vừa học vừa chơi, vừa nhớ vừa vui. Chữ Hán sẽ trở thành người bạn, không phải kẻ thù.”</p>
+
+<p><b>(Ánh sáng dịu, các học sinh cầm bút, ‘ruy băng’ thanh điệu bay quanh nhưng lần này không còn khiêu khích. Mọi người cùng luyện chữ, vừa cười vừa học.)</b></p>
+
+</div>
+
+<div class="scene">
+<h2>CẢNH 3</h2>
+
+<button onclick="playDance()">🎵 Nhạc nhảy</button>
+
+<p><span class="character">Chữ Hán:</span> (vừa nhảy vừa nói, giọng kiêu nhưng hài hước) “Cậu nghĩ lần này cậu có thể nhớ được tớ chứ? Chữ ‘马’ đây… ‘mǎ’, không phải ‘mà’! Nhớ chưa?”</p>
+
+<p><span class="character">Linh:</span> (cầm bút, mắt sáng, hơi run run) “Ừ… tớ… tớ sẽ thử! ‘马’… ‘mǎ’… mmm… con ngựa tung tăng nhảy múa…”</p>
+
+<p><b>(Cô gật đầu, khuyến khích. Ruy băng bay vòng quanh Linh theo nhịp điệu thanh điệu ‘mǎ’)</b></p>
+
+<p><span class="character">Chữ Hán:</span> (giả bộ tức giận, nhún vai) “Hahaha! Lần này được rồi… nhưng còn chữ ‘谢’ nữa! ‘xiè’ – cảm ơn – cậu dám thử không?”</p>
+
+<p><span class="character">Linh:</span> (cười, tự tin hơn) “‘Xiè’… xin… cảm ơn… cúi đầu… như… con mèo trên bàn!”</p>
+
+<p><span class="character">Bạn 1:</span> (giơ tay, chen vào) “Cậu Linh ơi, tớ cũng muốn thử! ‘你’… ‘nǐ’… đúng không nhỉ?”</p>
+
+<p><span class="character">Bạn 2:</span> “‘学’… ‘xué’… thấy vui hơn khi tưởng tượng học trò nhỏ đang nhảy trên bàn ghế!”</p>
+
+<p><span class="character">Chữ Hán:</span> (nhún nhảy vòng quanh lớp, giọng nhẹ hơn) “Hahaha… cuối cùng cậu cũng chịu chơi với tớ, nhỉ? Nhớ từng nét, từng thanh điệu… cậu làm tớ hài lòng rồi đấy!”</p>
+
+<p><span class="character">Linh:</span> (cười lớn, mắt sáng lên, cầm bút vẽ lên bảng) “Đúng rồi… tớ nhớ rồi! ‘马 mǎ’, ‘谢 xiè’, ‘你 nǐ’, ‘学 xué’… từng chữ là một câu chuyện!”</p>
+
+<p><span class="character">Bạn 3:</span> (vừa học vừa hô theo nhịp) “Vui quá! Tớ cũng nhớ chữ lâu hơn, không còn quên liền nữa!”</p>
+
+<p><span class="character">Cô:</span> (giơ tay, nhấn mạnh) “Nhớ là: học từng nét, kết hợp hình ảnh, âm thanh và câu chuyện. Luyện tập thường xuyên, tạo niềm vui, chữ Hán sẽ trở thành người bạn.”</p>
+
+<p><span class="character">Chữ Hán:</span> (cười mỉa nhưng dễ chịu, bước gần Linh) “Hahaha… cậu đã tiến bộ thật rồi. Cậu có dám chinh phục tớ hết tất cả chữ không?”</p>
+
+<p><span class="character">Linh:</span> (giơ tay quyết tâm, cười rạng rỡ) “Có! Tớ sẽ chinh phục cậu theo cách của riêng mình… vừa học vừa vui!”</p>
+
+<p><span class="character">Chữ Hán:</span> (giọng nghiêm nhưng vẫn kiêu) “Được rồi… đây là thử thách cuối cùng. Chữ ‘爱’ – ‘ài’, tình yêu. Cậu dám chinh phục tớ không? Dám nhớ cả ý nghĩa lẫn thanh điệu không?”</p>
+
+<p><span class="character">Linh:</span> (nở nụ cười, tay cầm bút vững vàng) “Có! Tớ sẽ nhớ… từng nét, từng thanh điệu… và cho cậu thấy tớ đã học được gì!”</p>
+
+<p><span class="character">Cô:</span> (mỉm cười khích lệ) “Chia từng nét, liên tưởng hình ảnh, kết hợp âm thanh và kể câu chuyện. Mỗi chữ là một nhân vật, mỗi thanh điệu là nhịp điệu. Em đã sẵn sàng chưa?”</p>
+
+<p><span class="character">Các bạn học sinh:</span> (đồng thanh) “Chúng em sẵn sàng!”</p>
+
+<p><span class="character">Linh:</span> (tập trung, vừa viết vừa đọc to) “‘Ài’… tình yêu… trái tim đỏ thắm… tớ nhớ rồi!”</p>
+
+<p><span class="character">Sân khấu:</span> (Các bạn cùng giơ tờ giấy có chữ ‘爱’ và đọc đồng thanh)</p>
+
+<p><span class="character">Chữ Hán:</span> (giả vờ bất ngờ) “Hahaha… không thể tin được! Các cậu… thực sự nhớ tớ rồi sao?”</p>
+
+<p><span class="character">Linh:</span> (cười rạng rỡ, giơ bút như cờ chiến thắng) “Không dễ dàng đâu… tớ đã luyện tập, kết hợp âm thanh, hình ảnh, câu chuyện… và thấy học chữ Hán vui hơn rất nhiều!”</p>
+
+<p><span class="character">Bạn 1:</span> (vỗ tay) “Đúng rồi! Nhìn Linh mà xem, tớ cũng muốn thử chữ khó tiếp theo!”</p>
+
+<p><span class="character">Bạn 2:</span> (nhảy lên) “Tớ cũng thế, giờ tớ nhớ lâu hơn rồi! Hahaha!”</p>
+
+<p><span class="character">Cô:</span> (bước ra giữa sân khấu) “Khi học bằng niềm vui, bằng hình ảnh và câu chuyện – không còn gì là khó nữa!”</p>
+
+<p><span class="character">Chữ Hán:</span> (giọng nhẹ nhàng hơn) “Hahaha… cậu thực sự đã thắng tớ… chiến thắng này… đẹp đấy!”</p>
+
+<p><span class="character">Linh:</span> (cười lớn, nhảy theo ruy băng) “Tớ đã chinh phục được cậu… và tớ sẽ không ngừng học nữa! Tớ yêu chữ Hán!”</p>
+
+<p><span class="character">Các bạn học sinh:</span> (reo hò) “Chinh phục! Chinh phục! Chinh phục chữ Hán!”</p>
+
+<p><span class="character">Cô:</span> (vỗ tay) “Học mà vui là học lâu dài. Hãy nhớ: chữ Hán không đáng sợ, chỉ cần biết cách ‘chơi’ với nó!”</p>
+
+<p><span class="character">Chữ Hán:</span> (giả vờ buồn nhưng vẫn vui) “Thôi… tớ công nhận cậu đã thắng… nhưng lần sau tớ sẽ khó tính hơn đấy!”</p>
+
+<p><span class="character">Linh:</span> (cười hăng hái) “Đồng ý! Lần sau tớ sẽ còn mạnh mẽ hơn nữa!”</p>
+
+<p><b>(Âm nhạc dâng cao, tất cả cùng nhảy theo ruy băng thanh điệu. Ánh sáng rực rỡ chiếu lên các chữ Hán trên bảng. Kết thúc: Linh cười rạng rỡ, Chữ Hán nhìn theo nửa kiêu nửa thích thú, 
+    cả lớp vỗ tay reo hò.)</b></p>
+
+</div>
+
+<!-- ===== SCRIPT JS ===== -->
+<script>
+function stopAll() {
+    document.querySelectorAll("audio").forEach(a => {
+        a.pause();
+        a.currentTime = 0;
+    });
+}
+
+function playBG() {
+    stopAll();
+    document.getElementById("bgMusic").play();
+}
+
+function stopBG() {
+    document.getElementById("bgMusic").pause();
+}
+
+function playScene1() {
+    stopAll();
+    document.getElementById("scene1Music").play();
+}
+
+function playSad() {
+    stopAll();
+    document.getElementById("sadMusic").play();
+}
+
+function playDance() {
+    stopAll();
+    document.getElementById("danceMusic").play();
+}
+</script>
+
+</body>
+</html>
