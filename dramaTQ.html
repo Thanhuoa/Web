@@ -53,19 +53,32 @@ button {
     <source src="nhac-nhay.mp3" type="audio/mpeg">
 </audio>
 
+<audio id="footstep">
+    <source src="Music/footstep.mp3" type="audio/mpeg">
+</audio>
+
+<audio id="khongainoichiatay">
+    <source src="Music/khongainoichiatay.mp3" type="audio/mpeg">
+</audio>
+
 <!-- ===== CONTROL ===== -->
 <div>
-    <button onclick="playBG()">PAUSE</button>
+    <button onclick="pauseWithFade()">⏸ PAUSE</button>
 </div>
+
 
 <div class="scene">
 <h2>CẢNH 1</h2>
 
-<button onclick="playScene1()">🎵 Nhạc Hongkong</button>
-<button onclick="playSad()">🎵 Nhạc buồn</button>
+<audio controls>
+  <source src="Music\hongkong.mp3" type="audio/mpeg">
+</audio>
+<p></p>
 
 <p class="stage">(Chữ Hán bay lơ lửng)</p>
-<p>(KHIÊM RA SAU GHẾ MỚI TẮT NHẠC)</p>
+
+<p><span class="character">(KHIÊM RA SAU GHẾ MỚI TẮT NHẠC)</span></p> 
+
 <p>
     <span class="character">Linh:</span> Ơ… những chữ này… nhìn như đang… nhảy múa vậy! 
     Mình nhớ là đang trong lớp học tiết tiếng Trung mà, Linh ơi là Linh, học hành kiểu gì mà lậm tới mức lạc vào lễ hội chữ Hán luôn rồi?
@@ -113,7 +126,15 @@ button {
 
 <p><span class="character">Linh:</span> (ném sách xuống đất, giận dỗi) “Đủ rồi! Tớ… tớ bỏ cuộc! Đã học 2 năm rồi nhưng tớ chẳng thể nhớ nổi cậu nữa!”</p>
 
+<audio controls>
+  <source src="Music\Honlecuaem.mp3" type="audio/mpeg">
+</audio>
+<p></p>
+
+
 <p><span class="character">Chữ Hán:</span> (giả vờ giận, hát) “2 năm qua cậu nghĩ chỉ có mình cậu cố gắng à? Còn tớ... tớ cũng đã bên cạnh cậu 2 năm rồi đấy! Sống như một thằng chồng không danh phận. 2 năm cố chấp...”</p>
+
+<p><b><span class="character">(TẮT NHẠC)</span></b></p>
 
 <p><span class="character">Linh:</span> (dở khóc dở cười, nắm tóc) “Tại vì cậu quá khó! Nhìn một phát là muốn ói… Chúng mình không chung đường đâu Hán ạ!”</p>
 
@@ -125,6 +146,11 @@ button {
 
 <div class="scene">
 <h2>CẢNH 2</h2>
+
+<audio controls>
+  <source src="Music/footstep.mp3" type="audio/mpeg">
+</audio>
+<p></p>
 
 <p><b>(Tiếng bạn gọi Linh dậy: “Linh, dậy đi, Linh... sao ngủ gật trong lớp mà ngủ sâu thế”. Linh giật mình tỉnh dậy)</b></p>
 
@@ -173,7 +199,10 @@ button {
 <div class="scene">
 <h2>CẢNH 3</h2>
 
-<button onclick="playDance()">🎵 Nhạc nhảy</button>
+<audio controls>
+  <source src="Music/Merrygo.mp3" type="audio/mpeg">
+</audio>
+<p></p>
 
 <p><span class="character">Chữ Hán:</span> (vừa nhảy vừa nói, giọng kiêu nhưng hài hước) “Cậu nghĩ lần này cậu có thể nhớ được tớ chứ? Chữ ‘马’ đây… ‘mǎ’, không phải ‘mà’! Nhớ chưa?”</p>
 
@@ -238,40 +267,114 @@ button {
 <p><b>(Âm nhạc dâng cao, tất cả cùng nhảy theo ruy băng thanh điệu. Ánh sáng rực rỡ chiếu lên các chữ Hán trên bảng. Kết thúc: Linh cười rạng rỡ, Chữ Hán nhìn theo nửa kiêu nửa thích thú, 
     cả lớp vỗ tay reo hò.)</b></p>
 
+<audio controls>
+  <source src="Music/Thescript.mp3" type="audio/mpeg">
+</audio>
+<p></p>
 </div>
 
 <!-- ===== SCRIPT JS ===== -->
 <script>
-function stopAll() {
-    document.querySelectorAll("audio").forEach(a => {
-        a.pause();
-        a.currentTime = 0;
-    });
+let currentAudio = null;
+
+async function pauseWithFade(duration = 1000) {
+    let audios = document.querySelectorAll("audio"); 
+        audios.forEach(a => { a.pause(); // ❌ dừng ngay lập tức 
+            a.currentTime = 0; }); 
+            currentAudio = null;
 }
+
 
 function playBG() {
     stopAll();
-    document.getElementById("bgMusic").play();
+    currentAudio = document.getElementById("bgMusic");
+    currentAudio.play();
 }
 
 function stopBG() {
     document.getElementById("bgMusic").pause();
 }
 
-function playScene1() {
-    stopAll();
-    document.getElementById("scene1Music").play();
+async function playScene1() {
+    await stopAll();
+    currentAudio = document.getElementById("scene1Music");
+    currentAudio.currentTime = 0;
+    currentAudio.play();
 }
 
-function playSad() {
-    stopAll();
-    document.getElementById("sadMusic").play();
+async function playSad() {
+    await stopAll(2000);
+    currentAudio = document.getElementById("khongainoichiatay");
+    currentAudio.currentTime = 0;
+    currentAudio.play();
 }
 
-function playDance() {
-    stopAll();
-    document.getElementById("danceMusic").play();
+async function playDance() {
+    await stopAll(800);
+    currentAudio = document.getElementById("danceMusic");
+    currentAudio.currentTime = 0;
+    currentAudio.play();
 }
+
+async function footStep() {
+    await stopAll(300);
+    currentAudio = document.getElementById("footstep");
+    currentAudio.currentTime = 0;
+    currentAudio.play();
+}
+
+function fadeOutPromise(audio, duration = 1000) {
+    return new Promise(resolve => {
+        let startVolume = audio.volume;
+        let startTime = performance.now();
+
+        function fade(currentTime) {
+            let elapsed = currentTime - startTime;
+            let progress = elapsed / duration;
+
+            if (progress < 1) {
+                audio.volume = startVolume * (1 - progress);
+                requestAnimationFrame(fade);
+            } else {
+                audio.volume = 0;
+                audio.pause();
+                audio.currentTime = 0;
+                audio.volume = 1;
+                resolve();
+            }
+        }
+
+        requestAnimationFrame(fade);
+    });
+}
+
+
+function stopAll(duration = 1000) {
+    let audios = document.querySelectorAll("audio");
+    let promises = [];
+
+    audios.forEach(a => {
+        if (!a.paused) {
+            promises.push(fadeOutPromise(a, duration));
+        }
+    });
+
+    return Promise.all(promises);
+}
+
+
+function playLimited() {
+    const audio = document.getElementById("myAudio");
+
+    audio.currentTime = 0; // bắt đầu từ đầu
+    audio.play();
+
+    setTimeout(() => {
+        audio.pause();
+    }, 5000); // 5000 ms = 5 giây
+}
+
+
 </script>
 
 </body>
